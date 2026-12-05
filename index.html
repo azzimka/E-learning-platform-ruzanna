@@ -16,54 +16,44 @@
 <body>
 
     <header>
-
         <div class="father">
-
             <div class="logo-nav">
-
-                <img class="logo" src="./img/Logo.svg" alt="error">
-
-                <nav>
-                    <a href="">Home</a>
+                <img class="logo" src="./img/Logo.svg" alt="Learning platform logo">
+                <nav id="main-nav">
+                    <a href="" aria-current="page">Home</a>
                     <a href="">Courses</a>
                     <a href="">About Us</a>
                     <a href="">Pricing</a>
                     <a href="">Contact</a>
                 </nav>
-
             </div>
 
             <div class="btns">
-                <button class="btn-1">Sign up</button>
-                <button class="btn-2">Login</button>
+                <button class="btn-1" type="button">Sign Up</button>
+                <button class="btn-2" type="button">Login</button>
             </div>
 
-            <button class="burger"> <img src="./img/burger.svg" alt=""> </button>
+            <button class="burger" type="button" aria-label="Toggle menu" aria-controls="main-nav" aria-expanded="false">
+                <img src="./img/burger.svg" alt="">
+            </button>
         </div>
 
 
     </header>
 
-    <section>
-        <div>
-            <div>
-                <div class="first">
-                    <img src="" alt="">
-                    <h1> <span> Unlock </span> Your Creative Potential</h1>
-                </div>
+    <section class="hero">
+        <div class="first">
+            <img class="abstract-line" src="./img/Abstract-Line.svg" alt="">
+            <div class="lightning">
+                <img src="./img/Vector.svg" alt="">
             </div>
-            <div>
-                <div>
-                    <h2>with Online Design and Development Courses.</h2>
-                    <p>Learn from Industry Experts and Enhance Your Skills.</p>
-                </div>
-            </div>
-            <div>
-                <div class="btns-2">
-                    <button class="button1">Explore Courses</button>
-                    <button class="button2">View Pricing</button>
-                </div>
-            </div>
+            <h1><span>Unlock</span> Your Creative Potential</h1>
+        </div>
+        <h2>with Online Design and Development Courses.</h2>
+        <p>Learn from Industry Experts and Enhance Your Skills.</p>
+        <div class="btns-2">
+            <button class="button1" type="button">Explore Courses</button>
+            <button class="button2" type="button">View Pricing</button>
         </div>
     </section>
 

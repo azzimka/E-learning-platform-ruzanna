@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        section {
+            width: 600px;
+            height: 600px;
+            border: solid;
+            position: relative;
+        }
+
+        .child-1 {
+            width: 200px;
+            height: 200px;
+            background-color: aqua;
+            position: absolute;
+            z-index: 10;
+        }
+
+        .child-2 {
+            width: 200px;
+            height: 200px;
+            position: absolute;
+            background-color: green;
+        }
+
+        .child-3 {
+            width: 200px;
+            height: 200px;
+            background-color: blue;
+            position: absolute;
+            z-index: 13;
+        }
+    </style>
+</head>
+<body>
+
+    <section>
+        <div class="child-1"></div>
+        <div class="child-2"></div>
+        <div class="child-3"></div>
+    </section>
+
+
+    
+</body>
+</html>
