@@ -245,3 +245,69 @@ nav a[aria-current="page"] {
         margin-top: 24px;
     }
 }
+
+
+.brands {
+    width: 100%;
+}
+
+.brands-container {
+    /* не больше чем n px */
+    max-width: 1060px;
+    margin: 80px auto;
+    display: flex;
+    padding: 20px;
+    background-color: #FCFCFD;
+    border-radius: 12px;
+}
+
+.brand-item {
+    flex: 1;
+    padding: 20px;
+    border-right: 1px solid rgb(231, 228, 228);
+    display: flex;
+    justify-content: center;
+}
+
+.brand-item:last-child {
+    border: 0;
+}
+
+.youtube {
+    max-width: 1060px;
+    margin: auto;
+}
+
+iframe {
+    width: 100%;
+    height: 600px;
+}
+
+.benefits {
+    width: 100%;
+}
+
+.benefits-father {
+    max-width: 1060px;
+    margin: 100px auto;
+}
+
+.top-benefits div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.top-benefits p {
+    font-size: 14px;
+    margin-top: 5px;
+    color: #434242;
+}
+
+.top-benefits button {
+    width: 100px;
+    height: 43px;
+    border: none;
+    background-color: #FCFCFD;
+    border-radius: 8px;
+}
