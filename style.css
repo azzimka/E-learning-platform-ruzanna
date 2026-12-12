@@ -273,6 +273,22 @@ nav a[aria-current="page"] {
     border: 0;
 }
 
+@media (max-width: 650px){
+
+
+    .hide-mobile {
+        display: none;
+    }
+    .brand-item:nth-child(3){
+        border-right: none;
+    }
+
+    .brand-item img {
+        max-width: 100%;
+    }
+}
+
+
 .youtube {
     max-width: 1060px;
     margin: auto;
@@ -281,6 +297,15 @@ nav a[aria-current="page"] {
 iframe {
     width: 100%;
     height: 600px;
+    aspect-ratio: 16 / 9;
+    border: none;
+    border-radius: 12px;
+}
+
+@media (max-width: 650px){
+    iframe {
+        height: 300px;
+    }
 }
 
 .benefits {
