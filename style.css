@@ -285,10 +285,12 @@ iframe {
 
 .benefits {
     width: 100%;
+
 }
 
 .benefits-father {
-    max-width: 1060px;
+    max-width: 1460px;
+    padding: 0px 80px;
     margin: 100px auto;
 }
 
@@ -310,4 +312,59 @@ iframe {
     border: none;
     background-color: #FCFCFD;
     border-radius: 8px;
+}
+
+/* карточки */
+.cards{
+    display: flex;
+    justify-content: space-between;
+
+    margin-top: 50px;
+    flex-wrap: wrap;
+
+    
+}
+
+
+.card-item {
+    width: 413px;
+    height: 346px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+
+    background-color: white;
+    padding: 16px 16px;
+    border-radius: 10px;
+}
+
+
+
+.card-item h1 {
+    text-align: end;
+    font-size: 40px;
+}
+
+.card-item h4 {
+    font-size: 16px;
+}
+
+.card-item p {
+    font-size: 13px;
+}
+
+.card-item div {
+    text-align: end;
+}
+
+.card-item div button {
+    background-color: #FCFCFD;
+    border: 1px solid #F1F1F3 ;
+    width: 54px;
+    height: 54px;
+    border-radius: 6px;
+}
+
+.top-card {
+    margin-bottom: 20px;
 }
