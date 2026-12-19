@@ -304,7 +304,7 @@ iframe {
 
 @media (max-width: 650px){
     iframe {
-        height: 300px;
+        height: auto;
     }
 }
 
@@ -392,4 +392,83 @@ iframe {
 
 .top-card {
     margin-bottom: 20px;
+}
+
+
+
+
+
+.courses {
+    width: 100%;
+
+}
+
+.courses-father {
+    max-width: 1460px;
+    padding: 0px 80px;
+    margin: 100px auto;
+}
+
+.top-courses div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.top-courses p {
+    font-size: 14px;
+    margin-top: 5px;
+    color: #434242;
+}
+
+.top-courses button {
+    width: 100px;
+    height: 43px;
+    border: none;
+    background-color: #FCFCFD;
+    border-radius: 8px;
+}
+
+
+
+/* карточки */
+.courses-items{
+    display: flex;
+    justify-content: space-between;
+
+    margin-top: 50px;
+    flex-wrap: wrap;
+
+    
+}
+
+
+.course-item {
+    width: calc((100% - 20px) / 2);
+    min-height: 613px;              
+    padding: 40px;                  
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; 
+    gap: 24px;
+    background-color: white;
+    border: 1px solid #f1f1f3;
+    border-radius: 10px;
+}
+
+.course-item img {
+    width: 100%;
+    display: block;
+    border-radius: 8px;
+}
+
+.course-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.course-tags {
+    display: flex;
+    gap: 10px;
 }
