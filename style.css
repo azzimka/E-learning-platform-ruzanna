@@ -589,5 +589,343 @@ iframe {
 
 
 
+/* Блок pricing */
+.pricing {
+    width: 100%;
+}
+
+.pricing-father {
+    max-width: 1460px;
+    padding: 0px 80px;
+    margin: 100px auto;
+}
+
+.pricing-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 40px;
+}
+
+.pricing-text {
+    max-width: 780px;
+}
+
+.pricing-text h2 {
+    font-size: 38px;
+    font-weight: 600;
+    color: #262626;
+}
+
+.pricing-text p {
+    font-size: 14px;
+    line-height: 22px;
+    margin-top: 8px;
+    color: #4c4c4d;
+}
+
+.pricing-toggle {
+    background-color: #ffffff;
+    padding: 12px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.toggle-btn {
+    border: none;
+    background-color: transparent;
+    color: #4c4c4d;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 14px 24px;
+    border-radius: 6px;
+}
+
+.toggle-btn.active {
+    background-color: #ff9500;
+    color: #ffffff;
+}
+
+.pricing-cards {
+    margin-top: 60px;
+    padding: 50px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    display: flex;
+    gap: 30px;
+}
+
+.pricing-card {
+    flex: 1;
+    background-color: #fcfcfd;
+    border: 1px solid #f1f1f3;
+    border-radius: 12px;
+    padding: 40px 24px 24px;
+    display: flex;
+    flex-direction: column;
+}
+
+.plan-name {
+    width: 100%;
+    padding: 12px;
+    background-color: #fff9f0;
+    border: 1px solid #ffeacc;
+    border-radius: 6px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 500;
+    color: #262626;
+}
+
+.plan-price {
+    text-align: center;
+    margin: 40px 0;
+}
+
+.price-value {
+    font-size: 60px;
+    font-weight: 600;
+    color: #262626;
+}
+
+.price-period {
+    font-size: 16px;
+    font-weight: 500;
+    color: #4c4c4d;
+}
+
+.plan-features-box {
+    flex: 1;
+    background-color: #ffffff;
+    border: 1px solid #f1f1f3;
+    border-bottom: none;
+    border-radius: 14px 14px 0 0;
+    padding: 30px;
+}
+
+.plan-features-box h3 {
+    text-align: center;
+    font-size: 18px;
+    font-weight: 500;
+    color: #262626;
+    margin-bottom: 24px;
+}
+
+.plan-features {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.feature-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px;
+    border: 1px solid #f1f1f3;
+    border-radius: 6px;
+    font-size: 14px;
+    color: #4c4c4d;
+}
+
+.feature-icon {
+    width: 28px;
+    height: 28px;
+    flex-shrink: 0;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.feature-icon.check {
+    background-color: #fff4e5;
+}
+
+.feature-icon.check img {
+    width: 16px;
+    height: 16px;
+    display: block;
+}
+
+.feature-icon.cross {
+    background-color: transparent;
+    border: 1px solid #f1f1f3;
+}
+
+.feature-icon.cross img {
+    width: 12px;
+    height: 12px;
+    display: block;
+}
+
+.plan-btn {
+    width: 100%;
+    padding: 18px;
+    background-color: #ff9500;
+    color: #ffffff;
+    border: none;
+    border-radius: 0 0 8px 8px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+@media (max-width: 900px) {
+    .pricing-father {
+        padding: 0 24px;
+    }
+
+    .pricing-top {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .pricing-cards {
+        padding: 24px;
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 650px) {
+    .pricing-father {
+        padding: 0 16px;
+        margin: 60px auto;
+    }
+
+    .pricing-cards {
+        margin-top: 40px;
+        padding: 16px;
+        gap: 20px;
+    }
+
+    .pricing-card {
+        padding: 24px 16px 16px;
+    }
+
+    .plan-features-box {
+        padding: 20px 16px;
+    }
+
+    .price-value {
+        font-size: 48px;
+    }
+}
+
+
+.faq {
+    width: 100%;
+    padding: 0px 80px;
+    margin-bottom: 80px;
+}
+
+.faq-father {
+    max-width: 1460px;
+    margin: auto;
+    padding: 80px 80px;
+    display: flex;
+    justify-content: space-between;
+    background-color: white;
+    border-radius: 12px;
+}
+
+.left {
+    display: flex;
+    flex-direction: column;
+    align-items: self-start;
+    gap: 80px;
+    max-width: 400px;
+
+}
+
+.left-content {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.left-content h1 {
+    font-size: 38px;
+    font-weight: 600;
+}
+
+.left-content p {
+    color: #333333;
+}
+
+.left button {
+    width: 130px;
+    height: 50px;
+    border: 1.5px solid #F1F1F3;
+    border-radius: 8px;
+    background-color: transparent;
+}
+
+/* Теперь ширина .right всегда будет ровно 630px (а на узких экранах плавно сожмётся) */
+.right {
+    width: 100%;
+    max-width: 630px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+/* Убираем стандартный треугольник во всех браузерах */
+.faq-question {
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+}
+
+
+/* Сама карточка вопроса */
+.faq-item {
+    background-color: #ffffff;
+    border: 1px solid #f1f1f3;
+    border-radius: 10px;
+    padding: 24px 30px;
+}
+
+/* Квадратная кремовая кнопка с плюсиком */
+.faq-icon {
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+    border-radius: 6px;
+    background-color: #fff4e5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    color: #262626;
+}
+
+/* Когда ЗАКРЫТО — рисуем "+" */
+.faq-icon::after {
+    content: "+";
+}
+
+/* Когда ОТКРЫТО (есть атрибут [open]) — меняем на "×" */
+.faq-item[open] .faq-icon::after {
+    content: "×";
+}
+
+/* Линия и отступ перед ответом */
+.faq-answer {
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid #f1f1f3;
+    color: #4c4c4d;
+}
+
+/* Серая плашка со стрелкой внутри ответа */
+
+
+
 
 
